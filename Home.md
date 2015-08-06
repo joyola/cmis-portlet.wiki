@@ -1,5 +1,4 @@
-
-* Portlet Setup
+# Portlet Setup
 
 ![](https://lh3.googleusercontent.com/5bxez5Y9N9E-QcO5Bjkqi6RS8FVv5F7QzTGH4zeYMPIFeRa-cyo9nkxEfobZf-fiASh8HmtsVzxw2Gg=w1332-h514)
 
@@ -13,8 +12,10 @@
 
 > Root Folder = Existing folder path (it will be the root path on the navigation)
 
-LDAP Configurarion (It's neccessary because the credentials of current user is used for login in Alfresco):
+**LDAP Configurarion** (It's neccessary because the credentials of current user is used for login in Alfresco):
+
 1. [For Liferay](http://www.liferay.com/es/community/wiki/-/wiki/Main/LDAP)
+
 2. [For Alfresco](http://docs.alfresco.com/4.1/concepts/auth-ldap-intro.html)
 
 * Create Folder
