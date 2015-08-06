@@ -13,6 +13,10 @@
 
 > Root Folder = Existing folder path (it will be the root path on the navigation)
 
+LDAP Configurarion (It's neccessary because the credentials of current user is used for login in Alfresco):
+1. [For Liferay](http://www.liferay.com/es/community/wiki/-/wiki/Main/LDAP)
+2. [For Alfresco](http://docs.alfresco.com/4.1/concepts/auth-ldap-intro.html)
+
 * Create Folder
 * Upload File
 * Upgrade File
